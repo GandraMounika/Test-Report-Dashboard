@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: test-report-dashboard-backend
+    env: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./backend/Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 5000
+
+  - type: web
+    name: test-report-dashboard-frontend
+    env: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./frontend/Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: REACT_APP_API_URL
+        value: https://test-report-dashboard-backend.onrender.com
