@@ -1,0 +1,319 @@
+/* ==============================
+   Global
+============================== */
+.App {
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ==============================
+   Header
+============================== */
+.app-header {
+  padding: 10px 20px 16px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.project-title {
+  margin: 10px 10px 10px 10px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  width: 100%;
+  max-width: 1400px;
+  margin-inline: auto;
+}
+
+.breadcrumb-container,
+.toggle-container {
+  display: flex;
+  align-items: center;
+}
+
+/* ==============================
+   Breadcrumb
+============================== */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #333;
+}
+
+.breadcrumb-part {
+  font-weight: 600;
+  color: #000;
+  cursor: pointer;
+  padding: 4px 8px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  transition: 0.2s ease;
+  font-size: 18px;
+}
+
+.breadcrumb-part:hover {
+  border-color: rgba(0, 0, 0, 0.2);
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.breadcrumb-part:active {
+  background-color: rgba(0, 0, 0, 0.15);
+  transform: scale(0.97);
+}
+
+.breadcrumb-separator {
+  color: #000;
+  margin: 0 6px;
+}
+
+/* ==============================
+   Search Bar
+============================== */
+.search-bar {
+  position: relative;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* ==============================
+   Section Titles
+============================== */
+.section-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 16px 20px 8px 20px;
+  font-size: 1rem;
+}
+
+.section-title {
+  font-weight: 600;
+  color: #111;
+  margin:20px 0 20px 0;
+}
+
+.sort-controls span {
+  margin-left: 12px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #333;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.sort-controls span:hover {
+  background: rgba(0,0,0,0.05);
+}
+
+/* ==============================
+   Wrapper
+============================== */
+.file-list-wrapper {
+  max-width: 1400px;
+  margin-inline: auto;
+  margin-bottom: 20px;
+}
+
+/* ==============================
+   List View
+============================== */
+.file-list.list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.file-list.list .file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px;
+  margin: 0 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #fff;
+  transition: 0.2s;
+}
+
+.file-list.list .file-item:hover {
+  background-color: #f0f0f0;
+}
+
+.file-list.list .icon {
+  font-size: 2rem;
+}
+
+.file-list.list .name {
+  flex: 1;
+  font-size: 1rem;
+  color: #333;
+}
+
+.file-list.list .meta {
+  text-align: right;
+  min-width: 100px;
+  font-size: 0.8rem;
+  color: #555;
+}
+
+/* ==============================
+   Grid View
+============================== */
+.file-list.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+  justify-content: start;
+}
+
+.file-list.grid .file-item {
+  width: 140px;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.file-list.grid .file-item:hover {
+  transform: scale(1.05);
+  transition: transform 0.2s;
+}
+
+.file-list.grid .icon {
+  font-size: 5rem;
+}
+
+.file-list.grid .name {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.file-list.grid .meta {
+  font-size: 0.7rem;
+  color: #555;
+  text-align: center;
+}
+
+/* ==============================
+   No Results
+============================== */
+.no-results {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+  margin: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+}
+
+/* ==============================
+   Context Menu
+============================== */
+.context-menu {
+  position: absolute;
+  z-index: 1000;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  min-width: 150px;
+}
+
+.context-menu ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.context-menu li {
+  padding: 8px 12px;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+.context-menu li:hover {
+  background-color: #f0f0f0;
+}
+
+/* ==============================
+   Modal
+============================== */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  max-width: 80%;
+  max-height: 80%;
+  overflow: auto;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.right-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.global-sort span {
+  margin-left: 12px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #333;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.global-sort span:hover {
+  background: rgba(0,0,0,0.05);
+}
